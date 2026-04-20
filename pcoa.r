@@ -10,6 +10,7 @@ dt.to.matrix <- function(x) {
   x
 }
 
+# plot file
 pdf("genus_bray.pdf")
 
 # bray, natural count
